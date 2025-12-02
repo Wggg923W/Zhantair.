@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Кино-Плейлист</title>
+    <style>
+        /* (Стили остаются прежними) */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        h2 {
+            color: #5a5a5a;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        .film-item {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+        }
+        .film-item img {
+            width: 100px;
+            height: 150px;
+            margin-right: 15px;
+            border-radius: 3px;
+            object-fit: cover;
+        }
+        .film-info {
+            flex-grow: 1;
+        }
+        .best-films-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .best-film-card {
+            background: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .best-film-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🍿 Мой Кино-Портал</h1>
+        <p>Лучшие фильмы и Ваш личный плейлист</p>
+    </header>
+
+    <div class="container">
+
+        <h2>🏆 Лучшие фильмы всех времен</h2>
+        <div class="best-films-grid">
+            
+            <div class="best-film-card">
+                <img src="shawshank.webp.webp" alt="Постер фильма Побег из Шоушенка">
+                <h3>Побег из Шоушенка</h3>
+                <p>Год: 1994</p>
+            </div>
+
+            <div class="best-film-card">
+                <img src="ot.webp.webp" alt="Постер фильма Крестный отец">
+                <h3>Крестный отец</h3>
+                <p>Год: 1972</p>
+            </div>
+
+            <div class="best-film-card">
+                <img src="bat.jpg.jpg" alt="Постер фильма Темный рыцарь">
+                <h3>Темный рыцарь</h3>
+                <p>Год: 2008</p>
+            </div>
+        </div>
+
+        ---
+        
+        <h2>▶️ Мой Плейлист (К просмотру)</h2>
+        
+        <div class="film-item">
+            <img src="na.jpg.jpg" alt="Постер фильма Начало">
+            <div class="film-info">
+                <h3>Начало</h3>
+                <p>Жанр: Научная фантастика, Триллер</p>
+                <p>Продолжительность: 2ч 28м</p>
+            </div>
+        </div>
+
+        <div class="film-item">
+            <img src="du.jpg.jpg" alt="Постер фильма Дюна">
+            <div class="film-info">
+                <h3>Дюна</h3>
+                <p>Жанр: Фантастика, Приключения</p>
+                <p>Продолжительность: 2ч 35м</p>
+            </div>
+        </div>
+
+        <div class="film-item">
+            <img src="in.jpg.jpg" alt="Постер фильма Интерстеллар">
+            <div class="film-info">
+                <h3>Интерстеллар</h3>
+                <p>Жанр: Фантастика, Драма</p>
+                <p>Продолжительность: 2ч 49м</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
